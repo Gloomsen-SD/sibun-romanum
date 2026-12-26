@@ -1,3 +1,5 @@
+<img width="65" height="66" alt="Screenshot 2026-12-26 183301" src="https://github.com/user-attachments/assets/233c3ade-b885-42e2-9f72-31e0962c014e" />
+
 # Sibun Romanum
 
 A 5×5 number puzzle with an antique stone look.
@@ -27,6 +29,10 @@ All commands below start in the project root.
 
 ### LiveCode (original 2019 baseline)
 
+<img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/2512672d-5533-4f8f-9222-15d93feb5cd9" />
+<img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/d51f7ced-b8e4-4517-9644-336416f8521e" />
+
+
 `livecode/Sibun.livecode` is where it all began. If you still have a copy of **LiveCode Community** 8 or newer (ideally 9.5.x), you can open it and play, or try porting from the original yourself. Compatibility is not guaranteed in newer versions or in the Community edition's successor.
 
 The ports are not museum replicas. Compared to the original:
@@ -36,6 +42,9 @@ The ports are not museum replicas. Compared to the original:
 * The original script can also reset to an empty board (all zeros). The ports always start with random values.
 
 ### Python
+
+<img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/6d90f501-6c51-4098-a6a5-e5087457b0a2" />
+
 
 No third-party packages. On Debian/Ubuntu you may need `sudo apt install python3-tk`.
 
@@ -52,6 +61,9 @@ Run `python\build_windows_onefile.bat`. It installs PyInstaller and builds `pyth
 
 ### JavaScript
 
+<img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/5e7e3340-6924-4b71-af57-ce7262f09d9e" />
+
+
 Open `web/index.html` in a browser. No build step; the `web` folder can be hosted as-is.
 
 Note for hosting: the page loads the Cinzel font from Google Fonts. If privacy rules (hello, GDPR) matter to you, host the font yourself or remove the link.
@@ -67,6 +79,8 @@ python -m http.server 8000 -d web
 Then open `http://localhost:8000`. Offline, a fallback font may replace Cinzel. After changing web files, bump the cache name in `web/sw.js`.
 
 ### TypeScript
+
+<img width="25%" height="25%" alt="image" src="https://github.com/user-attachments/assets/bd9c0a9c-0d03-4723-89ce-1753225dc1e7" />
 
 ```sh
 cd typescript
