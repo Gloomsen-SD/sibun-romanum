@@ -1,0 +1,8 @@
+{
+  "name": "sibun-romanum-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sibun Romanum - TypeScript browser port",
+  "scripts": { "build": "tsc -p tsconfig.json" },
+  "devDependencies": { "typescript": "^5.7.2" }
+}

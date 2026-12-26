@@ -1,0 +1,34 @@
+:root { --bg: #6f6658; --stone: #b9ad96; --ink: #2e271d; --cell: clamp(48px, 15vw, 68px); }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+       padding: 16px; background: var(--bg); color: var(--ink);
+       font-family: Cinzel, "Palatino Linotype", "Times New Roman", serif; }
+h1 { color: #ece3cf; text-shadow: 2px 2px #2a231a; letter-spacing: .1em; text-align: center; }
+main { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 24px; }
+.game { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+#board { display: grid; grid-template-columns: repeat(5, var(--cell)); gap: 6px;
+         padding: 10px; border: 6px solid #4a4236; }
+#jokers, .actions { display: flex; gap: 8px; min-height: 40px; }
+#jokers { min-height: var(--cell); }
+
+/* Stone slab: SVG noise as grain, beveled edges */
+.stone { background-color: var(--stone); border: 4px solid; border-color: #e8dfcb #5c5345 #5c5345 #e8dfcb;
+         background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E"); }
+button.stone { font: 700 1rem Cinzel, "Palatino Linotype", serif; color: #584d3d; cursor: pointer;
+               text-shadow: 1px 1px #f3ecdc, -1px -1px #2a231a; padding: 8px 16px; }
+button.tile { width: var(--cell); height: var(--cell); padding: 0; font-size: 1.2rem; }
+button.stone:focus-visible { outline: 3px solid #fff5d8; }
+button.pressed { border-color: #5c5345 #e8dfcb #e8dfcb #5c5345; }
+button.stage0 { background-color: #8f9e6e; }
+button.stage1 { background-color: #c4a35a; }
+button.stage2 { background-color: #a8604c; }
+button.chosen { background-color: #8f8370; }
+
+.next { margin: 0; padding: 4px 20px; font-weight: 700; }
+.next strong { font-size: 2rem; margin-left: 12px; vertical-align: middle; }
+.rules { max-width: 340px; padding: 8px 22px; line-height: 1.5; }
+.rules h2 { text-align: center; }
+.rules h3 { font-size: .95rem; border-top: 2px solid #8f8370; padding-top: 10px; margin-bottom: 4px; }
+.rules p { margin-top: 0; font-size: .9rem; }
+footer { margin-top: auto; padding-top: 24px; color: #ece3cf; font-size: .85rem; text-align: center; }
+footer a { color: inherit; }

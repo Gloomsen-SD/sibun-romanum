@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6f6658" />
+  <title>Sibun Romanum</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">VII</span><div><h1>Sibun Romanum</h1><p>A number puzzle carved in stone</p></div></div>
+      <nav><button id="rules-button" class="quiet-button">Rules</button><button id="info-button" class="quiet-button">Info</button></nav>
+    </header>
+
+    <section class="board-frame" aria-label="Game board">
+      <div id="board" class="board"></div>
+    </section>
+
+    <section class="status-panel" aria-live="polite">
+      <div class="status-label" id="status-label">NEXT</div>
+      <div id="next-value" class="next-value">I</div>
+    </section>
+
+    <section class="joker-section">
+      <div class="section-caption">JOKERS · CHOOSE ONCE PER GAME</div>
+      <div id="jokers" class="joker-row"></div>
+    </section>
+
+    <footer class="actions">
+      <button id="new-game" class="action-button">New game</button>
+      <button id="numeral-toggle" class="action-button secondary">I II III / 1 2 3</button>
+    </footer>
+    <p class="footer-note">Bring all 25 fields to VII.</p>
+  </main>
+
+  <dialog id="dialog">
+    <div class="dialog-stone"><h2 id="dialog-title"></h2><div id="dialog-content"></div><button id="dialog-close" class="action-button">Close</button></div>
+  </dialog>
+  <script defer src="dist/main.js"></script>
+</body>
+</html>
