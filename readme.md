@@ -6,7 +6,7 @@ A 5×5 number puzzle with an antique stone look.
 
 [Ports](#ports) · [How to Play](#how-to-play) · [AI Note](#ai-note) · [License](#author-and-license)
 
-**Sibun Romanum** is a port of my first self-written game *Sibun*, which I created in 2019 using LiveCode Community 9.5.0. Since the Community edition has since been discontinued and I have moved on to other languages, I am now porting *Sibun* to additional systems and stacks. *(Yep, I'm single and I have a lot of time.)*
+**Sibun Romanum** is a port of my first self-written game *Sibun*, which I created in 2019 using LiveCode Community 8 / 9.5.0. Since the Community edition has since been discontinued and I have moved on to other languages, I am now porting *Sibun* to additional systems and stacks. *(Yep, I'm single and I have a lot of time.)*
 
 ## Ports
 
